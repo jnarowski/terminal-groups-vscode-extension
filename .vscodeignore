@@ -2,4 +2,5 @@
 .gitignore
 *.vsix
 AGENTS.md
+CLAUDE.md
 hooks/**
